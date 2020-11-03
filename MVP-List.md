@@ -8,6 +8,26 @@ critical -> important -> optional -> ignore
 Fallingfruit.org has the following navlinks:
 
 - map (CRITICAL - THE MEAT)
+  - google maps api... duh
+  - header has the following options:
+    - address input
+    - "zoom to me" button (req. user location)
+    - filter by edible type
+    - three checkboxes 
+      - "tree inventories" (specific kind of "foragable")
+      - "invasive" (show... invasive species)
+      - "labels" (shows name of forageable next to pin)
+  - the map itself:
+    - on clicking a single pin a label box is opened up containing info (from add location form)
+      - view reviews; add review
+      - view info; edit info
+      - report link
+      - copy link to pin
+      - zoom to pin
+      - view pin in street view
+    - right-click on map to add location
+    - large numbers of pins are clustered into clickable with size based on number of pins - clicking cluster zooms map in on area.
+
 
 - about (optional)
   - about the project; about their staff; company info
@@ -45,6 +65,7 @@ Fallingfruit.org has the following navlinks:
   - obvious must have
   - users are not required to sign up to view things, but in order to comment/add locations/whatever you gotta be logged in.
   - basically - all get routes are not protected; all post routes are protected
+  - note that signup form has additional options (email alerts, edit map anonymously) and a "foraging range" (to determine which email alerts are relevant)
 
 
 - links to social media (IGNORE)
