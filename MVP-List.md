@@ -5,17 +5,18 @@
 - post requests require login
 - note that signup form has additional options (email alerts, edit map anonymously) and a "foraging range" (to determine which email alerts are relevant)
 
-## Map
-- google maps api... duh
-- header has the following options:
-  - address input
-  - "zoom to me" button (req. user location)
-  - filter by edible type
-  - three checkboxes 
-    - "tree inventories" (specific kind of "foragable")
-    - "invasive" (show... invasive species)
-    - "labels" (shows name of forageable next to pin)
-- the map itself:
+## Map (Google Maps API)
+
+#### map header options:
+- address input
+- "zoom to me" button (req. user location)
+- filter by edible type
+- three checkboxes 
+  - "tree inventories" (specific kind of "foragable")
+  - "invasive" (show... invasive species)
+  - "labels" (shows name of forageable next to pin)
+
+#### map itself:
   - on clicking a single pin a label box is opened up containing info (from add location form)
     - view reviews; add review
     - view info; edit info
